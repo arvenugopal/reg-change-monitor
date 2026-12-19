@@ -124,6 +124,16 @@ python3.12 -m venv .venv && .venv/bin/pip install -e ".[dev]"
 .venv/bin/rcm demo --llm-mode mock
 ```
 
+### Option C: Local Python API + Streamlit UI (No Docker Required)
+
+```bash
+# Terminal 1 — FastAPI backend (SQLite + LocalVectorStore, snapshot mode)
+.venv/bin/uvicorn rcm.api.app:app --port 8000
+
+# Terminal 2 — Streamlit Dashboard (http://localhost:8501)
+.venv/bin/streamlit run src/rcm/ui/app.py
+```
+
 ---
 
 ## Quality Gates & 30-Case Historical Evaluation Suite
