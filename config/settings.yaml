@@ -1,0 +1,31 @@
+crawler:
+  default_mode: snapshot
+  respect_robots_txt: true
+  min_delay_seconds: 2.0
+  request_timeout_seconds: 15.0
+  user_agent: "RegChangeMonitorRefBot/0.1 (+https://github.com/arvenugopal/reg-change-monitor)"
+  allowed_hosts:
+    - www.mas.gov.sg
+    - www.bnm.gov.my
+
+rag:
+  top_k: 3
+  min_similarity: 0.20
+  embedding_dim: 384
+
+llm:
+  default_mode: mock
+  bedrock_region: ap-southeast-1
+  bedrock_model_id: anthropic.claude-3-5-sonnet-20241022-v2:0
+  bedrock_guardrail_id: ""
+  bedrock_guardrail_version: "DRAFT"
+
+jira_mock:
+  project_key: REGCOMP
+  base_url: "https://jira-mock.internal.example"
+
+digest:
+  sender: "reg-monitor@finbank.example"
+  recipients:
+    - "chief-compliance@finbank.example"
+    - "risk-committee@finbank.example"

@@ -1,0 +1,36 @@
+sources:
+  - source_id: mas-notices
+    regulator: MAS
+    doc_type: notice
+    url: "https://www.mas.gov.sg/regulation/regulations-and-guidance?types=Notices"
+    schedule_cron: "0 1 * * *"
+  - source_id: mas-circulars
+    regulator: MAS
+    doc_type: circular
+    url: "https://www.mas.gov.sg/regulation/regulations-and-guidance?types=Circulars"
+    schedule_cron: "0 1 * * *"
+  - source_id: mas-guidelines
+    regulator: MAS
+    doc_type: guideline
+    url: "https://www.mas.gov.sg/regulation/regulations-and-guidance?types=Guidelines"
+    schedule_cron: "0 2 * * *"
+  - source_id: mas-consultations
+    regulator: MAS
+    doc_type: consultation
+    url: "https://www.mas.gov.sg/publications/consultations"
+    schedule_cron: "0 2 * * *"
+  - source_id: bnm-policy-docs
+    regulator: BNM
+    doc_type: policy_document
+    url: "https://www.bnm.gov.my/policy-documents"
+    schedule_cron: "0 3 * * *"
+  - source_id: bnm-exposure-drafts
+    regulator: BNM
+    doc_type: consultation
+    url: "https://www.bnm.gov.my/regulations/exposure-drafts"
+    schedule_cron: "0 3 * * *"
+  - source_id: bnm-circulars
+    regulator: BNM
+    doc_type: circular
+    url: "https://www.bnm.gov.my/circulars"
+    schedule_cron: "0 4 * * *"

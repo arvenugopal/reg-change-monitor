@@ -1,0 +1,57 @@
+[
+  {
+    "doc_id": "MAS-626",
+    "regulator": "MAS",
+    "doc_type": "notice",
+    "title": "MAS Notice 626 \u2014 AML/CFT Prevention (Banks)",
+    "url": "https://www.mas.gov.sg/regulation/notices/notice-626",
+    "published_date": "2025-06-30",
+    "v1_file": "mas_626_v1.pdf",
+    "v2_file": "mas_626_v2.pdf",
+    "version": "2025-07"
+  },
+  {
+    "doc_id": "BNM-RMIT",
+    "regulator": "BNM",
+    "doc_type": "policy_document",
+    "title": "BNM Risk Management in Technology (RMiT)",
+    "url": "https://www.bnm.gov.my/-/rmit",
+    "published_date": "2023-06-01",
+    "v1_file": "bnm_rmit_v1.pdf",
+    "v2_file": "bnm_rmit_v2.pdf",
+    "version": "2023-06"
+  },
+  {
+    "doc_id": "MAS-P017-2025",
+    "regulator": "MAS",
+    "doc_type": "consultation",
+    "title": "MAS Consultation Paper P017-2025 \u2014 AI Risk Management Guidelines",
+    "url": "https://www.mas.gov.sg/publications/consultations",
+    "published_date": "2025-11-13",
+    "v1_file": null,
+    "v2_file": "mas_p017_2025.html",
+    "version": "2025-11"
+  },
+  {
+    "doc_id": "BNM-FTFC-2024",
+    "regulator": "BNM",
+    "doc_type": "policy_document",
+    "title": "BNM Fair Treatment of Financial Consumers Policy Document",
+    "url": "https://www.bnm.gov.my/policy-documents",
+    "published_date": "2024-03-27",
+    "v1_file": null,
+    "v2_file": "bnm_ftfc_2024.html",
+    "version": "2024-03"
+  },
+  {
+    "doc_id": "MAS-658",
+    "regulator": "MAS",
+    "doc_type": "notice",
+    "title": "MAS Notice 658 \u2014 Management of Outsourced Relevant Services",
+    "url": "https://www.mas.gov.sg/regulation/notices/notice-658",
+    "published_date": "2023-12-11",
+    "v1_file": "mas_658_outsourcing.pdf",
+    "v2_file": "mas_658_outsourcing.pdf",
+    "version": "2024-12"
+  }
+]

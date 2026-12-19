@@ -1,0 +1,6 @@
+min_tag_accuracy: 0.90
+min_mapping_precision: 0.85
+max_missed_change_rate: 0.05
+min_citation_correctness: 0.90
+min_date_extraction_accuracy: 0.90
+min_high_impact_approval_gate_pass: 1.00
