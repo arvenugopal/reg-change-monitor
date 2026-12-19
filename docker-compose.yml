@@ -1,0 +1,52 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: rcm
+      POSTGRES_USER: rcm_demo
+      POSTGRES_PASSWORD: rcm_demo_local_only
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rcm_demo -d rcm"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      RCM_LLM_MODE: mock
+      RCM_CRAWLER_MODE: snapshot
+      RCM_VECTOR_BACKEND: pgvector
+      RCM_DATABASE_URL: postgresql+psycopg://rcm_demo:rcm_demo_local_only@postgres:5432/rcm
+      RCM_CACHE_DIR: /app/cache
+      RCM_OUTBOX_DIR: /app/outbox
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - cache:/app/cache
+      - outbox:/app/outbox
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    environment:
+      RCM_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  cache:
+  outbox:
